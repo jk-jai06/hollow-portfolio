@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* Font Variables */
+:root {
+  --font-heading: 'Cinzel', serif;
+  --font-body: 'Crimson Text', serif;
+}
+
+/* Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #050508;
+  color: #e8e0d0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #050508;
+}
+::-webkit-scrollbar-thumb {
+  background: #ffffff20;
+}
+
+/* Glow Utilities */
+.glow-text {
+  text-shadow:
+    0 0 20px rgba(150, 200, 255, 0.4),
+    0 0 40px rgba(150, 200, 255, 0.2),
+    0 0 80px rgba(150, 200, 255, 0.1);
+}
+
+.glow-border {
+  box-shadow:
+    0 0 10px rgba(150, 200, 255, 0.1),
+    inset 0 0 10px rgba(150, 200, 255, 0.05);
+}
+
+.glow-soft {
+  text-shadow: 0 0 30px rgba(200, 220, 255, 0.3);
+}
